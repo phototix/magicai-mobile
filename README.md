@@ -69,9 +69,8 @@ configuration are available.
 4. Place `google-services.json` in the project root. It is excluded from git by
    `.gitignore`, but included in EAS Build uploads by `.easignore`.
 5. Configure the Expo/EAS project and FCM credentials.
-6. Set the EAS project ID one of these ways:
-   - after `eas init`, add `extra.eas.projectId` in `app.json`, or
-   - set `EXPO_PUBLIC_EAS_PROJECT_ID` in the build environment.
+6. Set the EAS project ID in `app.config.js` or with
+   `EXPO_PUBLIC_EAS_PROJECT_ID` in the build environment.
 7. `app.config.js` automatically includes `google-services.json` when it exists
    and reads the EAS project ID from the environment.
 
