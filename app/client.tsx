@@ -5,6 +5,7 @@ import React, { useEffect, useState } from "react";
 import {
   ActivityIndicator,
   Alert,
+  Linking,
   Text,
   TouchableOpacity,
   useColorScheme,
@@ -22,6 +23,7 @@ import { isFullSyncDone, maybeFullSync } from "../lib/sync";
 import { safeGetHost } from "../lib/url-utils";
 import {
   MAGICAI_ABOUT_TEXT,
+  MAGICAI_PRIVACY_URL,
   MAGICAI_SERVER_LABEL,
   MAGICAI_SERVER_URL,
   MAGICAI_VERSION,
@@ -242,7 +244,17 @@ export default function ClientScreen() {
       >
         <TouchableOpacity
           onPress={() =>
-            Alert.alert("About MagicAI", `${MAGICAI_ABOUT_TEXT}\n\nVersion ${MAGICAI_VERSION}`)
+            Alert.alert(
+              "About MagicAI",
+              `${MAGICAI_ABOUT_TEXT}\n\nVersion ${MAGICAI_VERSION}\n\nPrivacy: ${MAGICAI_PRIVACY_URL}`,
+              [
+                {
+                  text: "Privacy policy",
+                  onPress: () => Linking.openURL(MAGICAI_PRIVACY_URL),
+                },
+                { text: "Close", style: "cancel" },
+              ]
+            )
           }
         >
           <Text style={{ color: C.primary, fontWeight: "700" }}>About</Text>

@@ -8,6 +8,7 @@ export const MAGICAI_SERVER_LABEL = "MagicAI";
 export const MAGICAI_PUSH_REGISTER_URL = "https://account-magicai.webbypage.com/api/push/register";
 export const MAGICAI_ADMIN_PATH = "/admin/users";
 export const MAGICAI_VERSION = "1.0.0";
+export const MAGICAI_PRIVACY_URL = "https://magicai.webbypage.com/privacy/";
 export const MAGICAI_ABOUT_TEXT =
   "MagicAI is an independent client for Open WebUI. Open WebUI is a separate open-source project. MagicAI is not affiliated with or endorsed by the Open WebUI project.";
 
