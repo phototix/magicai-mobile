@@ -71,7 +71,12 @@ configuration are available.
 6. Set the EAS project ID one of these ways:
    - after `eas init`, add `extra.eas.projectId` in `app.json`, or
    - set `EXPO_PUBLIC_EAS_PROJECT_ID` in the build environment.
-7. Enable the `expo-notifications` plugin (already present in `app.json`).
+7. Provide `google-services.json` without committing it:
+   - place it in the project root for a local build, or
+   - upload it as an EAS secret file and expose its path through the
+     `GOOGLE_SERVICES_JSON` environment variable.
+8. `app.config.js` automatically includes `google-services.json` when it exists
+   and reads the EAS project ID from the environment.
 
 The app registers its Expo push token with:
 
@@ -89,6 +94,7 @@ Expo push when a new account is pending approval.
 npm install -g eas-cli
 eas login
 eas init
+eas secret:create --scope project --name GOOGLE_SERVICES_JSON --type file --value ./google-services.json
 eas build --platform android --profile preview
 ```
 
