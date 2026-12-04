@@ -66,16 +66,13 @@ configuration are available.
 1. Create a Firebase project.
 2. Add an Android app with package name `com.webbypage.magicai`.
 3. Download `google-services.json`.
-4. Do **not** commit `google-services.json`; it is ignored by `.gitignore`.
+4. Place `google-services.json` in the project root. It is excluded from git by
+   `.gitignore`, but included in EAS Build uploads by `.easignore`.
 5. Configure the Expo/EAS project and FCM credentials.
 6. Set the EAS project ID one of these ways:
    - after `eas init`, add `extra.eas.projectId` in `app.json`, or
    - set `EXPO_PUBLIC_EAS_PROJECT_ID` in the build environment.
-7. Provide `google-services.json` without committing it:
-   - place it in the project root for a local build, or
-   - upload it as an EAS secret file and expose its path through the
-     `GOOGLE_SERVICES_JSON` environment variable.
-8. `app.config.js` automatically includes `google-services.json` when it exists
+7. `app.config.js` automatically includes `google-services.json` when it exists
    and reads the EAS project ID from the environment.
 
 The app registers its Expo push token with:
