@@ -1,0 +1,29 @@
+MagicAI Android Client
+======================
+
+This product includes software from the Open-WebUI-Client project:
+
+  https://github.com/Aevumis/Open-WebUI-Client
+
+Open-WebUI-Client is licensed under the GNU General Public License v3.0.
+The full license text is included in the LICENSE file.
+
+This repository is a modified version of that project, rebranded for the
+MagicAI deployment and modified to:
+
+  - lock the client to a single MagicAI server
+  - remove the server-URL entry flow
+  - add MagicAI app-shell branding
+  - add admin signup push notifications
+
+Open WebUI
+----------
+
+MagicAI is an independent client for Open WebUI:
+
+  https://github.com/open-webui/open-webui
+
+Open WebUI is a separate open-source project. MagicAI is not affiliated with,
+endorsed by, sponsored by, or maintained by the Open WebUI project.
+
+Source code for this GPL-3.0 build is available in this repository.
